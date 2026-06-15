@@ -1,0 +1,6 @@
+{
+  "name": "Roche Xpress",
+  "description": "Plateforme collaborative de livraison internationale peer-to-peer (P2P), optimisant les trajets existants pour réduire l'empreinte carbone.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
